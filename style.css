@@ -1,0 +1,57 @@
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  margin: 16px;
+}
+
+
+.traffic {
+  position: relative;          
+  display: inline-block;
+  width: 110px;
+  height: 300px;
+  margin: 12px 24px 28px 0;
+  background: #d9d9d9;
+  border: 2px solid #555;
+  border-radius: 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08) inset;
+}
+
+
+.traffic-position .red,
+.traffic-position .yellow,
+.traffic-position .green {
+  position: absolute;          
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  box-shadow: 0 0 0 4px rgba(0,0,0,.06) inset;
+}
+
+.traffic-position .red    { top:  18px; background: #ff1e1e; }
+.traffic-position .yellow { top: 114px; background: #ffe629; }
+.traffic-position .green  { top: 210px; background: #21b24a; }
+
+
+.traffic-transform .bulb {
+  position: absolute;          
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  box-shadow: 0 0 0 4px rgba(0,0,0,.06) inset;
+}
+
+
+.traffic-transform .red    { background: #ff1e1e; transform: translate(-50%,  18px); }
+.traffic-transform .yellow { background: #ffe629; transform: translate(-50%, 114px); }
+.traffic-transform .green  { background: #21b24a; transform: translate(-50%, 210px); }
+
+
+.traffic .red:hover    { filter: brightness(1.05); }
+.traffic .yellow:hover { filter: brightness(1.05); }
+.traffic .green:hover  { filter: brightness(1.05); }

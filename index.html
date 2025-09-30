@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Логвиненко Анастасія Ігорівна">
+  <meta name="keywords" content="html5, Лабораторна робота 1 ">
+  <meta name="description" content="Лабораторна робота №2. Таблиці в HTML-5. Створення зображень засобами трансформацій в CSS-3">
+  <title>Логвиненко А.І. Група ІК-31</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<style>
+    table {
+      border-collapse: collapse;
+      border: 2px solid #999;
+      table-layout: fixed;
+      margin: 20px auto;  
+      width: 800px;       
+    }
+    td {
+      border: 2px solid #999;
+      text-align: center;
+      padding: 8px;
+    }
+
+   
+    tr:first-child {
+      background-color: #218f8f;
+      font-weight: bold;
+    }
+    tr:first-child:hover {
+      background-color: #f5f521;
+      color: black;
+    }
+
+    tr:nth-child(2) {
+      background-color: #f5f521;
+      color: black;
+      font-weight: bold;
+    }
+    tr:nth-child(2):hover {
+      background-color: #218f8f;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center;">Варіант 1</h2>
+
+  <table border="1">
+
+  <tr>
+    <td colspan="2" rowspan="2">Логвиненко</td>
+    <td>Анастасія</td>
+    <td rowspan="2">Ігорівна</td>
+    <td rowspan="2"></td>
+  </tr>
+
+  
+  <tr>
+    <td>ІК-31, лаб 2, 21 вар.</td>
+  </tr>
+
+
+  <tr>
+    <td></td>
+    <td rowspan="2"></td>
+    <td rowspan="2"></td>
+    <td colspan="2" rowspan="2"></td>
+  </tr>
+
+
+  <tr>
+    <td></td>
+  </tr>
+</table>
+
+
+<h2>Завдання 2. Світлофор тільки CSS</h2>
+
+<h3>position</h3>
+<div class="traffic traffic-position" aria-label="Світлофор (position)">
+  <div class="red"></div>
+  <div class="yellow"></div>
+  <div class="green"></div>
+</div>
+
+<h3>transform</h3>
+<div class="traffic traffic-transform" aria-label="Світлофор (transform)">
+  <div class="bulb red"></div>
+  <div class="bulb yellow"></div>
+  <div class="bulb green"></div>
+</div>
+
+
+</body>
+</html>
